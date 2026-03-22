@@ -11,3 +11,11 @@ build/
 venv/
 .env
 .claude/settings.local.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.p8
+*.pfx
+*-firebase-adminsdk-*.json
